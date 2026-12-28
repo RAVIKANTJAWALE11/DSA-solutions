@@ -150,6 +150,7 @@
 | [0005-longest-palindromic-substring](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0022-generate-parentheses) |
 | [0115-distinct-subsequences](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0125-valid-palindrome) |
 | [0940-distinct-subsequences-ii](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0940-distinct-subsequences-ii) |
 | [1927-sum-game](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/1927-sum-game) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -271,6 +272,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0125-valid-palindrome](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0876-middle-of-the-linked-list) |
