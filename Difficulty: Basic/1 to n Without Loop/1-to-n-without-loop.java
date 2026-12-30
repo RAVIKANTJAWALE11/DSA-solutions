@@ -1,11 +1,12 @@
 class Solution {
-    int k = 1;
     public void printTillN(int n) {
         // code here
-        if(n!=0){
-            printTillN(n-1);
-            System.out.print(n +" ");
-        }
-        return;
+        print(n , 1);
+        
     }
+     public void print(int n , int a){
+         if(a>n) return;
+         System.out.print(a+" ");
+         print(n,a+1);
+     }
 }
