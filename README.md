@@ -53,6 +53,7 @@
 | [0046-permutations](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0054-spiral-matrix) |
+| [0078-subsets](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -312,6 +313,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0136-single-number) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -330,6 +332,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/RAVIKANTJAWALE11/DSA-solutions/tree/master/0078-subsets) |
 ## Bracket Sequences
 |  |
 | ------- |
