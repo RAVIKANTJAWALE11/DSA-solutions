@@ -12,8 +12,8 @@ class Solution {
         }
         int ele = nums[i];
         sub(nums, res, curr, i + 1);
-        curr.add(nums[i]);
-        sub(nums, res, curr, i + 1);
-        curr.remove(curr.size() - 1);
+        curr.add(ele);
+        sub(nums, res, curr, i + 1 );
+        curr.remove(curr.size() -1 );
     }
 }
